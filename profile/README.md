@@ -4,19 +4,20 @@
 
 # entinyGram
 
-a power-user Telegram client for Android: privacy tools, protected content, translation and AI, plugins, zero ads.
+a power-user Telegram client for Android: privacy tools, protected content, translation and AI, plugins, zero ads. [entinyGram Desktop](https://github.com/entinyGram/desktop) is an early beta for Windows x64.
 
-[download](https://github.com/entinyGram/android/releases) · [website](https://entaytion.is-a.dev/entinygram) · [channel](https://t.me/entinyGram) · [donate](https://entaytion.is-a.dev/donate)
+[android download](https://github.com/entinyGram/android/releases) · [website](https://entaytion.is-a.dev/entinygram) · [channel](https://t.me/entinyGram) · [donate](https://entaytion.is-a.dev/donate)
 
 ## what is inside
 
 | repository | contents |
 | --- | --- |
 | [android](https://github.com/entinyGram/android) | the client: patchset and kotlin code |
+| [desktop](https://github.com/entinyGram/desktop) | early Windows x64 beta: StGit patchset and C++ code |
 | [plugins](https://github.com/entinyGram/plugins) | official plugins |
 | [extera](https://github.com/entinyGram/extera) | experimental python plugin engine |
 | [website](https://github.com/entinyGram/website) | downloads, changelog and docs |
 
 ## credits
 
-built on [inugram](https://github.com/teidesu/inugram) by [@teidesu](https://github.com/teidesu) and the official [Telegram for Android](https://github.com/DrKLO/Telegram).
+built on [inugram](https://github.com/teidesu/inugram) by [@teidesu](https://github.com/teidesu) and the official [Telegram for Android](https://github.com/DrKLO/Telegram). the Windows client is based on [Telegram Desktop](https://github.com/telegramdesktop/tdesktop).
