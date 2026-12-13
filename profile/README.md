@@ -15,7 +15,7 @@ a power-user Telegram client for Android: privacy tools, protected content, tran
 | [android](https://github.com/entinyGram/android) | the client: patchset and kotlin code |
 | [desktop](https://github.com/entinyGram/desktop) | early Windows x64 beta: StGit patchset and C++ code |
 | [plugins](https://github.com/entinyGram/plugins) | official plugins |
-| [extera](https://github.com/entinyGram/extera) | experimental python plugin engine |
+| [engine/exteragram](https://github.com/entinyGram/engine/tree/main/exteragram) | experimental python plugin engine |
 | [website](https://github.com/entinyGram/website) | downloads, changelog and docs |
 
 ## credits
